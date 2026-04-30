@@ -99,7 +99,8 @@ public class RegionServiceTests
             [
                 new CoordinateDto { Longitude = 0, Latitude = 0 },
                 new CoordinateDto { Longitude = 10, Latitude = 0 },
-                new CoordinateDto { Longitude = 10, Latitude = 10 }
+                new CoordinateDto { Longitude = 10, Latitude = 10 },
+                new CoordinateDto { Longitude = 0, Latitude = 10 }
             ]
         };
 

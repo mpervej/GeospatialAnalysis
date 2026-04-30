@@ -12,6 +12,6 @@ public class CreateRegionDto
     public string? Description { get; set; }
 
     [Required]
-    [MinLength(3)]
+    [MinLength(4)]
     public IEnumerable<CoordinateDto> Boundary { get; set; } = [];
 }
