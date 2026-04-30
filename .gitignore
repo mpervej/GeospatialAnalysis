@@ -1,0 +1,12 @@
+# Build artifacts
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.idea/
+*.DS_Store
+
+# NuGet
+*.nupkg
+packages/
