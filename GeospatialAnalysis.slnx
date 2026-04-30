@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="GeospatialAnalysis.API/GeospatialAnalysis.API.csproj" />
+  <Project Path="GeospatialAnalysis.Application/GeospatialAnalysis.Application.csproj" />
+  <Project Path="GeospatialAnalysis.Domain/GeospatialAnalysis.Domain.csproj" />
+  <Project Path="GeospatialAnalysis.Infrastructure/GeospatialAnalysis.Infrastructure.csproj" />
+  <Project Path="GeospatialAnalysis.Shared/GeospatialAnalysis.Shared.csproj" />
+  <Project Path="GeospatialAnalysis.Tests/GeospatialAnalysis.Tests.csproj" />
+</Solution>
